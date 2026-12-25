@@ -1,6 +1,6 @@
 module github.com/marcbran/versource
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/charmbracelet/bubbles v1.0.0
@@ -11,7 +11,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/terraform-exec v0.26.0
 	github.com/hashicorp/terraform-json v0.29.0
-	github.com/jsonnet-bundler/jsonnet-bundler v0.6.0
+	github.com/jsonnet-bundler/jsonnet-bundler v0.6.1
 	github.com/marcbran/jpoet v0.30.0
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/sirupsen/logrus v1.10.2
